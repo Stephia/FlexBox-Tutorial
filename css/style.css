@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#conteiner_pai{
+    width: 80%;
+    background-color: rgb(211, 187, 155);
+    height: 80vh;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+}
+.item_son{
+    background-color: beige;
+    height: 30px;
+    border: 1px solid black;
+    /*flex: auto;*/
+    text-align: center;
+    /*align-items: center;*/
+}
